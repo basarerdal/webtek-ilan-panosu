@@ -81,6 +81,17 @@ a {
   color: var(--ana);
 }
 
+.denetimler {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bosluk);
+  margin-bottom: var(--bosluk);
+}
+
+.denetimler .alan-grubu {
+  flex: 1 1 220px;
+}
+
 #durum {
   color: var(--soluk-metin);
   font-style: italic;
