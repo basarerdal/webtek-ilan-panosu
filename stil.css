@@ -1,0 +1,171 @@
+:root {
+  --ton: 4; /* öğrenci numaramın son 3 hanesi: 004 → 4 */
+  --ana: hsl(var(--ton) 60% 35%);
+  --ana-acik: hsl(var(--ton) 60% 95%);
+  --ana-koyu: hsl(var(--ton) 60% 25%);
+  --arka-plan: hsl(var(--ton) 20% 98%);
+  --yuzey: #ffffff;
+  --metin: hsl(var(--ton) 15% 15%);
+  --soluk-metin: hsl(var(--ton) 10% 40%);
+  --kenar: hsl(var(--ton) 15% 85%);
+  --hata: hsl(0 70% 40%);
+  --yaricap: 10px;
+  --bosluk: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--metin);
+  background: var(--arka-plan);
+}
+
+/* ---------- Üst bölüm ---------- */
+header {
+  background: var(--ana);
+  color: #fff;
+  padding: var(--bosluk) calc(var(--bosluk) * 1.5);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bosluk);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+nav {
+  display: flex;
+  gap: var(--bosluk);
+}
+
+nav a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background: var(--ana-koyu);
+}
+
+/* ---------- Ana içerik ---------- */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: calc(var(--bosluk) * 1.5);
+}
+
+section {
+  margin-bottom: calc(var(--bosluk) * 2);
+}
+
+h2 {
+  color: var(--ana);
+  border-bottom: 2px solid var(--ana);
+  padding-bottom: 0.25rem;
+}
+
+a {
+  color: var(--ana);
+}
+
+#durum {
+  color: var(--soluk-metin);
+  font-style: italic;
+}
+
+#durum[data-durum="hata"] {
+  color: var(--hata);
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ---------- Form ---------- */
+#basvuru {
+  background: var(--yuzey);
+  border: 1px solid var(--kenar);
+  border-radius: var(--yaricap);
+  padding: calc(var(--bosluk) * 1.5);
+  max-width: 600px;
+  display: grid;
+  gap: var(--bosluk);
+}
+
+.alan-grubu {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.alan-grubu label {
+  font-weight: 600;
+}
+
+.alan-grubu.onay {
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 0.5rem;
+}
+
+.alan-grubu.onay label {
+  font-weight: normal;
+}
+
+input,
+select {
+  font: inherit;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--kenar);
+  border-radius: 6px;
+  background: #fff;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--ana);
+  outline-offset: 1px;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--ana);
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+  background: var(--ana-koyu);
+}
+
+#basvuru button[type="submit"] {
+  justify-self: start;
+}
+
+#basvuru-ileti {
+  font-weight: 600;
+  color: var(--ana);
+}
+
+/* ---------- Alt bölüm ---------- */
+footer {
+  text-align: center;
+  color: var(--soluk-metin);
+  border-top: 1px solid var(--kenar);
+  padding: var(--bosluk);
+}
