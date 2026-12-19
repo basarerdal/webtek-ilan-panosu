@@ -92,6 +92,45 @@ a {
   font-weight: 600;
 }
 
+/* ---------- İlan ızgarası ----------
+   auto-fit + minmax: her sütun en az 280 px olsun, yer kaldıkça yeni sütun açılsın.
+   375 px telefonda 1 sütun, 1200 px ekranda 3 sütun olur. @media gerekmez.
+   min(100%, 280px): çok dar ekranda kart taşmasın diye. */
+#ilanlar {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: var(--bosluk);
+}
+
+.kart {
+  background: var(--yuzey);
+  border: 1px solid var(--kenar);
+  border-top: 4px solid var(--ana);
+  border-radius: var(--yaricap);
+  padding: var(--bosluk);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.kart h3 {
+  margin: 0 0 0.25rem;
+  color: var(--ana);
+  font-size: 1.1rem;
+}
+
+.kart p {
+  margin: 0;
+}
+
+.kart p:nth-of-type(2) {
+  color: var(--soluk-metin);
+  font-size: 0.9rem;
+}
+
 /* ---------- Form ---------- */
 #basvuru {
   background: var(--yuzey);
