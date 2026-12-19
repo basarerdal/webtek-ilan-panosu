@@ -39,4 +39,4 @@ Bölüme gelen staj ve iş ilanlarını tek sayfada toplayan, sunucusuz (yalnız
 
 ## Yapay zekâ kullanımı
 
-Bu ödevde Claude (Anthropic) yapay zekâ asistanını kullandım. Asistan kodu benimle birlikte yazdı, her adımı ayrı bir commit olarak hazırladı ve kodun ne yaptığını bana açıkladı. Kodu okuyup anladıktan sonra depoya ekledim. "Deneyin" kutularındaki denemeleri kendi tarayıcımda DevTools ile kendim yaptım.
+Bu ödevde Claude (Anthropic) yapay zekasından yardım aldım. Yazdığım kodları ve commitleri ona göndererek hata kontrolü yaptım ve anlamadığım yerlerde sorular sordum. Kodu okuyup anladıktan sonra depoya ekledim. "Deneyin" kutularındaki denemeleri kendi tarayıcımda DevTools ile kendim yaptım.
