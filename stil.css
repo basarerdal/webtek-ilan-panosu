@@ -81,6 +81,29 @@ a {
   color: var(--ana);
 }
 
+.bolum-basligi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 2px solid var(--ana);
+  margin-bottom: var(--bosluk);
+}
+
+.bolum-basligi h2 {
+  border-bottom: none;
+  margin-bottom: 0.25rem;
+}
+
+#liste-sayisi {
+  background: var(--ana-acik);
+  color: var(--ana-koyu);
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+}
+
 .denetimler {
   display: flex;
   flex-wrap: wrap;
@@ -135,6 +158,21 @@ a {
 
 .kart p {
   margin: 0;
+}
+
+.kart .basvur {
+  margin-top: auto;      /* düğmeyi kartın en altına iter */
+  align-self: start;
+}
+
+.kart p:last-of-type {
+  margin-bottom: 0.75rem;
+}
+
+.basvur[aria-pressed="true"] {
+  background: var(--ana-acik);
+  color: var(--ana-koyu);
+  outline: 1px solid var(--ana);
 }
 
 .kart p:nth-of-type(2) {
